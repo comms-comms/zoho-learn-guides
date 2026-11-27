@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Coordinating the Earth Today Column – CBF Staff Guide</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+    :root{
+      --navy:#1F4A94; --green:#418344; --teal:#0EBBB9; --persimmon:#F45C02;
+      --saffron:#F5BD29; --raspberry:#FF126A; --charcoal:#333333; --liver:#4D4D4D; --platinum:#E6E6E6;
+    }
+    *{box-sizing:border-box;}
+    body{margin:0;font-family:'Outfit',Helvetica,Arial,sans-serif;color:var(--charcoal);background:#fff;line-height:1.65;}
+    .eyebrow{text-transform:uppercase;letter-spacing:1.5px;font-size:12px;font-weight:600;}
+    header.hero{background:linear-gradient(135deg,var(--navy),var(--green));color:#fff;padding:52px 24px 36px;}
+    .hero .eyebrow{color:rgba(255,255,255,.85);}
+    .hero h1{font-size:32px;margin:10px 0 12px;font-weight:700;}
+    .hero p.lead{max-width:760px;font-size:16px;color:rgba(255,255,255,.94);margin:0;}
+    nav.subnav{background:#fff;border-bottom:1px solid var(--platinum);position:sticky;top:0;padding:0 24px;overflow-x:auto;white-space:nowrap;z-index:10;}
+    nav.subnav a{display:inline-block;padding:14px 14px;color:var(--liver);text-decoration:none;font-size:13.5px;font-weight:600;border-bottom:3px solid transparent;}
+    nav.subnav a:hover{color:var(--navy);border-color:var(--saffron);}
+    main{max-width:880px;margin:0 auto;padding:40px 24px 70px;}
+    section{margin-bottom:52px;scroll-margin-top:56px;}
+    .section-label{color:var(--green);font-weight:700;text-transform:uppercase;font-size:12px;letter-spacing:1.5px;margin-bottom:6px;}
+    h2{font-size:23px;margin:0 0 14px;color:var(--navy);}
+    h3{font-size:17px;color:var(--charcoal);margin:22px 0 8px;}
+    .meta-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:1px;background:var(--platinum);border:1px solid var(--platinum);border-radius:10px;overflow:hidden;margin:18px 0;}
+    .meta-cell{background:#fff;padding:14px 16px;}
+    .meta-cell .k{font-size:11px;text-transform:uppercase;color:var(--liver);font-weight:700;letter-spacing:.5px;}
+    .meta-cell .v{font-size:14.5px;margin-top:4px;font-weight:600;color:var(--charcoal);}
+    .callout{border-left:4px solid var(--saffron);background:#FFFBEF;padding:14px 18px;border-radius:6px;margin:16px 0;font-size:14.5px;}
+    .callout.blue{border-color:var(--navy);background:#EEF3FB;}
+    .callout.green{border-color:var(--green);background:#EFF6EF;}
+    .callout.persimmon{border-color:var(--persimmon);background:#FEF1E9;}
+    .callout strong{color:var(--charcoal);}
+    .step{display:flex;gap:14px;margin-bottom:16px;}
+    .step .num{flex:0 0 30px;height:30px;border-radius:50%;background:var(--navy);color:#fff;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:13px;}
+    .step.sub .num{background:var(--teal);}
+    .step .body{padding-top:3px;font-size:14.5px;}
+    .step .body b{display:block;margin-bottom:2px;}
+    .feature-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:14px;margin-top:14px;}
+    .feature-card{border:1px solid var(--platinum);border-radius:10px;padding:16px;}
+    .feature-card h4{margin:0 0 6px;color:var(--navy);font-size:14.5px;}
+    .feature-card p{margin:0;font-size:13.5px;color:var(--liver);}
+    table.ref{width:100%;border-collapse:collapse;margin:14px 0;font-size:13.5px;}
+    table.ref th{background:var(--navy);color:#fff;text-align:left;padding:9px 11px;}
+    table.ref td{padding:9px 11px;border-bottom:1px solid var(--platinum);vertical-align:top;}
+    table.ref tr:nth-child(even) td{background:#FAFBFD;}
+    .badge{display:inline-block;padding:3px 10px;border-radius:12px;font-size:10.5px;font-weight:700;text-transform:uppercase;color:#fff;margin-left:6px;}
+    .badge.saffron{background:var(--saffron);color:#333;}
+    .badge.teal{background:var(--teal);}
+    .badge.persimmon{background:var(--persimmon);}
+    .badge.raspberry{background:var(--raspberry);}
+    .badge.green{background:var(--green);}
+    hr.div{border:none;border-top:2px solid var(--platinum);margin:36px 0;}
+    footer{background:var(--charcoal);color:#fff;text-align:center;padding:26px;font-size:13px;}
+    footer .brand{font-weight:700;margin-bottom:4px;}
+    footer .tag{color:#bbb;font-size:12px;margin-top:6px;}
+    a{color:var(--navy);}
+    code{background:#F4F4F4;padding:1px 6px;border-radius:4px;font-size:13px;}
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="eyebrow">Caribbean Biodiversity Fund · Staff Training Series</div>
+  <div class="eyebrow" style="margin-top:2px;">CBF Communications Manual</div>
+  <h1>Coordinating the "Earth Today" Weekly Column</h1>
+  <p class="lead">How Communications schedules, requests, and tracks CBF's weekly contribution to the Jamaica Gleaner's Earth Today column.</p>
+</header>
+
+<nav class="subnav">
+  <a href="#overview">Overview</a>
+  <a href="#timeline">Timeline</a>
+  <a href="#workflow">Workflow</a>
+  <a href="#schedule">Schedule Sheet</a>
+  <a href="#lateness">Managing Lateness</a>
+  <a href="#support">Support</a>
+</nav>
+
+<main>
+
+<section id="overview">
+  <div class="section-label">Overview</div>
+  <h2>What this article covers</h2>
+  <p><b>Earth Today</b> is a weekly column in the Jamaica Gleaner where CBF's technical experts and programme managers share Caribbean-driven solutions with a general audience. CBF is one of several contributors, so its submission slots are shared with other organizations — internal deadlines exist to protect CBF's turn.</p>
+  <div class="meta-grid">
+    <div class="meta-cell"><div class="k">Tracking tool</div><div class="v">CBF Schedule — Jamaica Gleaner Earth Today Weekly Column</div></div>
+    <div class="meta-cell"><div class="k">Editor deadline</div><div class="v">Every Friday</div></div>
+    <div class="meta-cell"><div class="k">Typical publish date</div><div class="v">Following Thursday (or as set by the editor)</div></div>
+    <div class="meta-cell"><div class="k">Who does this</div><div class="v">CBF Communications Officer</div></div>
+  </div>
+</section>
+
+<section id="timeline">
+  <div class="section-label">Reference</div>
+  <h2>The lead time</h2>
+  <p>Each team member is asked to contribute at least <b>3 months in advance</b> of their assigned slot. This buffer exists because CBF staff can be late submitting drafts or responding to reminders, and because the column competes for space with other contributors.</p>
+</section>
+
+<section id="workflow">
+  <div class="section-label">Core Task</div>
+  <h2>Coordinating a submission, start to finish</h2>
+  <div class="step"><div class="num">1</div><div class="body"><b>Request the article — 3+ months ahead</b>Assign a team member and working headline, and create their Google Doc from the author template with headline, name/title, deadlines, and the 500-word/2–3 image reminder pre-filled.</div></div>
+  <div class="step"><div class="num">2</div><div class="body"><b>Send draft reminders</b>Follow up as the internal submission deadline approaches. Expect to send more than one reminder — build this into the schedule rather than treating it as an exception.</div></div>
+  <div class="step"><div class="num">3</div><div class="body"><b>Comms reviews the draft</b>Check length (≤500 words), tone against the Author Guide (accessible, Caribbean-grounded, a hook opening, a quote or personal analogy), and that 2–3 images are attached.</div></div>
+  <div class="step"><div class="num">4</div><div class="body"><b>Send for management approval</b>Route the reviewed draft to the management team for sign-off ahead of the internal approval deadline.</div></div>
+  <div class="step"><div class="num">5</div><div class="body"><b>Submit to the editor — every Friday</b>Send the approved article and images to the Earth Today editor by Friday for the following week's slot.</div></div>
+  <div class="step"><div class="num">6</div><div class="body"><b>Confirm publication</b>The piece typically runs the following Thursday, or on the date the editor sets. Update the schedule with the published URL once it's live.</div></div>
+</section>
+
+<section id="schedule">
+  <div class="section-label">Reference</div>
+  <h2>Schedule sheet columns</h2>
+  <table class="ref">
+    <tr><th>Column</th><th>What to enter</th></tr>
+    <tr><td>Internal Submission</td><td>Date the draft is due from the team member to Communications</td></tr>
+    <tr><td>Internal Approval</td><td>Date the management team's approval is due</td></tr>
+    <tr><td>External Submission</td><td>Date the article goes to the Earth Today editor (Friday)</td></tr>
+    <tr><td>Publish Date</td><td>Expected publish date (typically the following Thursday)</td></tr>
+    <tr><td>Article</td><td>Working headline</td></tr>
+    <tr><td>Images</td><td>Short label for the image set attached</td></tr>
+    <tr><td>Author</td><td>Assigned CBF team member</td></tr>
+    <tr><td>Status</td><td>e.g. Assigned, Drafting, In Review, Submitted, Completed</td></tr>
+    <tr><td>Published URL</td><td>Link once live</td></tr>
+    <tr><td>Notes</td><td>Reminders sent, delays, editor changes to the publish date</td></tr>
+  </table>
+</section>
+
+<section id="lateness">
+  <div class="section-label">Managing the Process</div>
+  <h2>When a contributor is late</h2>
+  <p>CBF team members can be late submitting drafts or responding to reminders — this is expected, not exceptional. Because the column has a fixed weekly slot shared with other contributors, a late CBF draft risks losing that week's placement.</p>
+  <div class="callout persimmon"><strong>If a deadline is at risk:</strong> Escalate directly to the author's supervisor rather than waiting on further reminders, and flag it to the editor early if a swap or short delay may be needed. Note the delay and resolution in the Notes column so future scheduling can account for that contributor's typical turnaround.</div>
+</section>
+
+<section id="support">
+  <div class="section-label">Need Help?</div>
+  <h2>Getting support</h2>
+  <p>Questions about your assigned article, its deadline, or the column's editorial guidelines go to the Communications Team before your submission date — see the Author Guide for full tone and structure guidance.</p>
+</section>
+
+</main>
+
+<footer>
+  <div class="brand">Caribbean Biodiversity Fund</div>
+  <div>&copy; 2026 Caribbean Biodiversity Fund. All rights reserved.</div>
+  <div class="tag">CBF Staff Training Series · Communications Manual</div>
+</footer>
+
+</body>
+</html>
